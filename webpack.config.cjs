@@ -39,4 +39,15 @@ module.exports = {
 		}),
 	],
 	devtool: 'source-map',
+    experiments: {
+        asyncWebAssembly: true
+    },
+    module: {
+        rules: [
+        {
+            test: /\.wasm$/,
+            type: "webassembly/async"
+        }
+        ]
+    },
 };
